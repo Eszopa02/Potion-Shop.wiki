@@ -1,1 +1,1 @@
-Environment Modeling with Ambient Occlusion Shading TBA
+![](https://static.wixstatic.com/media/a9c9aa_220ece8b527d41f9b568ed48c21e9761~mv2.jpg/v1/fill/w_1663,h_1285,al_c,q_90/a9c9aa_220ece8b527d41f9b568ed48c21e9761~mv2.webp)
